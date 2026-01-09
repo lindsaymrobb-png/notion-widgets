@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Homeschool Wisdom</title>
+</head>
+<body>
+
+<div id="quote"></div>
+
+<script>
+const quotes = [
+  { text: "Children learn to read best when instruction is systematic, explicit, and joyful.", author: "Louisa Moats" },
+  { text: "Phonemic awareness is the foundation of reading success.", author: "Wiley Blevins" },
+  { text: "Strong readers are built, not born.", author: "Jan Hasbrouck" },
+  { text: "Reading difficulties are not a reflection of intelligence.", author: "Sally Shaywitz" },
+
+  { text: "Writing helps children organize their thinking.", author: "Lucy Calkins" },
+  { text: "Young writers grow when they are encouraged to tell their own stories.", author: "Ralph Fletcher" },
+  { text: "Children become writers by writing.", author: "Donald Graves" },
+  { text: "Writing is thinking on paper.", author: "William Zinsser" },
+
+  { text: "Children need to feel capable before they can feel confident in math.", author: "Jo Boaler" },
+  { text: "Math understanding grows through exploration and explanation.", author: "Jo Boaler" },
+
+  { text: "Kids do well if they can.", author: "Ross Greene" },
+  { text: "Learning sticks when children feel emotionally safe.", author: "Daniel Siegel" },
+  { text: "Effort builds ability.", author: "Carol Dweck" }
+];
+
+const q = quotes[Math.floor(Math.random() * quotes.length)];
+
+document.getElementById("quote").innerHTML = `
+<div style="
+  font-family: system-ui;
+  padding: 16px;
+  border-left: 4px solid #805ad5;
+  background: #faf5ff;
+  border-radius: 10px;
+">
+  <div style="font-size: 14px;">“${q.text}”</div>
+  <div style="margin-top: 6px; font-size: 11px; opacity:.7;">${q.author}</div>
+</div>
+`;
+</script>
+
+</body>
+</html>
